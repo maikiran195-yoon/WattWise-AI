@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">WattWise AI</string>
+    <string name="app_tagline">Know where your electricity goes. Know how to reduce it.</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_appliances">Appliances</string>
+    <string name="nav_insight">WattWise Insight</string>
+    <string name="action_add_appliance">Add Appliance</string>
+    <string name="action_load_demo">Load Demo Data</string>
+    <string name="action_clear_all">Clear All</string>
+    <string name="badge_estimated_notice">Estimated from appliance ratings &amp; usage (not measured meter data)</string>
+    <string name="insight_live_gemini_badge">Live Gemini AI recommendation via Firebase AI Logic</string>
+</resources>
